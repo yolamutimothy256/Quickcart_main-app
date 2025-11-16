@@ -1,0 +1,8 @@
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "quickcart.jpg"
+  adaptive_icon_background: "#6366F1"
+  adaptive_icon_foreground: "quickcart.jpg"
+  remove_alpha_ios: true
+
