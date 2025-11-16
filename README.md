@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QuickCart - Your One-Stop Mobile Shopping Hub
 
 QuickCart is a streamlined, user-friendly mobile shopping application designed for a seamless and efficient shopping experience. Built with Flutter (Dart) for the mobile app and Node.js/Express with MySQL for the backend.
@@ -170,3 +171,6 @@ The database includes the following tables:
 ## License
 
 This project is created for educational purposes.
+=======
+# Quickcart_main-app
+>>>>>>> e1a3c0ee140e9b0c20559a6d22b7bff8cf2ba40f
